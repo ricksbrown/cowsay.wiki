@@ -7,6 +7,8 @@ mvn release:clean release:prepare release:perform
 
 Make sure you are not on the Git master branch because the build checks things out and checks them back in.
 
+In NetBeans change profile from `<default config>` to `sonatype-oss-release`
+
 The POM file is mostly configured but needs to find some secrets in the `settings.xml` file.
 
 ```xml
